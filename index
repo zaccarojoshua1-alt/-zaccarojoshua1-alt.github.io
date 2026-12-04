@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rclone Personal Cloud Access</title>
+</head>
+<body>
+    <h1>Rclone Personal Cloud Access</h1>
+
+    <p>
+        This project uses Rclone to access and manage personal
+        Google Drive accounts through a self-hosted Home Assistant server.
+    </p>
+
+    <p>
+        Rclone allows the account owner to browse, upload, download
+        and manage files stored in their own Google Drive accounts.
+    </p>
+
+    <p>
+        The application is intended exclusively for personal use.
+        It is not a public cloud storage service.
+    </p>
+
+    <a href="privacy.html">Privacy Policy</a>
+</body>
+</html>
